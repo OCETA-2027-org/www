@@ -37,12 +37,14 @@ In Main Menu click Worlds button (yellow arrow on previous image). Then click "C
 ![alt text](OCETA-Guide_6-VRC-Must_Know/VRC-Menu-Current_World.png)
 
 Then click Rejoin button for current world
+
 ![alt text](OCETA-Guide_6-VRC-Must_Know/VRC-Menu-Rejoin.png)
 
 
 ### In case of problems with Audio
 
-In Menu click on the Speaker icon (red arrow).
+Again you can try Rejoin of Resync buttons or in Menu click on the Speaker icon (red arrow).
+
 ![alt text](OCETA-Guide_6-VRC-Must_Know/VRC-Menu-Audio.png)
 
 Then adjust respective Volume slider
@@ -50,6 +52,7 @@ Then adjust respective Volume slider
 Master is for all sounds. 
 World is for world sounds like presentations video player etc. 
 Voices is for other players' avatar voices.
+
 ![alt text](OCETA-Guide_6-VRC-Must_Know/VRC-Menu-Audio-Volume.png) 
 
 
