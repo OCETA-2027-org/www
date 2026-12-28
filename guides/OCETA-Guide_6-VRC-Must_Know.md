@@ -7,6 +7,8 @@ If I am not your friend on VR Chat yet, send me your VRChat ID by email (to czar
 
 Search for me (username: **_\_xCaprainx\__**) (red arrow and send me friend request - click "Add Friend"), 
 
+(To open the VRChat Main Menu click Esc on PC or manu button on VR controller)
+
 ![alt text](OCETA-Guide_6-VRC-Must_Know/VRC-Menu-Add_Frienf.png)
 
 When I notice your request and accept it (send me your VRChat ID before by email), then and and if we are already friends, click my icon in the Social menu "All Friends"
@@ -17,6 +19,8 @@ When I notice your request and accept it (send me your VRChat ID before by email
 ![alt text](OCETA-Guide_6-VRC-Must_Know/VRC-Menu-Friend-Join.png)
 
 ### In case of problems with presentation video screen in VRChat world 
+
+Youtube agressively blocks "suspicious" WiFi connections from Android devices like mobile apps or Quest WiFi so it is better to connect to worlds with YouTube streaming via PC Link or PC VRChat app.
 
 Might happen that your video will be much delayed, frozen or lost. 
 In this case try to resync your stream by using: 
