@@ -1,7 +1,6 @@
 
 # **About OCETA Ecosystem 2027: The Open Cutting-Edge Technologies Academia**
 
-
 Due to YouTube's recent difficult-to-predict and aggressive blocking of VRChat video players running on Android Quest or mobile devices, it is advised to connect to VRChat through PC Link instead of standalone Quest Wi-Fi or mobile devices for OCETA Talk Arena live presentations, or to watch them via MS Teams or VRChat PC (Non-VR). For Poster Sessions in OCETA Poster Hall, posters will be presented as still images so they will not impact Quest Wi-Fi performance. If poster presenters want to use videos (in addition to their main posters), they are advised to use static videos instead of YouTube.
 
 ## **1. Our Philosophy and Community**
