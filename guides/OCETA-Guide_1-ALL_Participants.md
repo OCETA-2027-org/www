@@ -19,16 +19,7 @@ To help you stay up-to-date, ask questions before/during/after the event, and co
 * **Within the MS Team, you'll find dedicated channels for:**
 
 
-## Schedule
-
-* **Technical Approach & Format:**<br>
-  * **Primary Venue:**  The "OCETA Arena," a custom-built virtual world in VRChat, offering an immersive conference experience (PC + Meta Quest/Android).
-  * **Hybrid Access:**  Live streaming of presentations via MS Teams and VRChat's video player.
-* **Event Schedule (CEST):**<br>
-  * The event starts at 8:00 AM Pacific Time (PT) / 5:00 PM (17:00) Central European Summer Time (CEST).
-  * Should take about 2h.
-
-## Good to know guide
+## Good to know guide about "OCETA Talk Arena" (OCETA Arena)
 
 * **Be Patient & Understanding:**  We're pioneering a complex setup, blending VRChat immersion with MS Teams accessibility. While the "OCETA Arena" in VRChat may appear visually simple, the underlying technology is intricate. As with any cutting-edge endeavor, there's a chance of encountering technical hiccups or unexpected script behaviors, especially related to multi-user interactions in VRChat and audio engineering. Your patience is greatly appreciated!
 * Presentations are to be shared on MS Teams and streamed into VRChat via Youtube Live streaming.
