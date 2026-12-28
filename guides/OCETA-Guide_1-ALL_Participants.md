@@ -8,16 +8,16 @@ We're thrilled to have you join our OCETA event! To ensure the best possible exp
 
 * If you want to see how current versions of the OCETA Talk Arena and OCETA Poster Hall looks like, log into [VRChat.com](http://vrchat.com) 
 and visit the worlds' pages see section VRChat Links in [https://oceta-2027-org.github.io/www/OCETA-CURRENT-LIVE-LINKS.html](https://oceta-2027-org.github.io/www/OCETA-CURRENT-LIVE-LINKS.html)   
-* If you would like to join OCETA Arena event in VR Chat please send your VR Chat ID to czart@amu.edu.pl and send a friend request to OCETA Lead VR Chat ID: “\_xCaptainx\_”
+* If you would like to join OCETA events in VR Chat please send your VR Chat ID to czart@amu.edu.pl and send a friend request to OCETA Lead VR Chat ID: “\_xCaptainx\_”
 
 ## Stay Connected & Informed with OCETA Connect on MS Teams!
 
 To help you stay up-to-date, ask questions before/during/after the event, and connect with the wider OCETA Connect community, we have a dedicated **Microsoft Teams space.**
 
 * **Join the "OCETA Connect Hub" Team on MS Teams:**<br>
-  * **URL:** [General - OCETA Connect - Microsoft Teams](https://teams.microsoft.com/l/team/19%3AnbOz9e0lMqp_xePd1XjyIKPgOVI3vY6SoHIrtNoUoPo1%40thread.tacv2/conversations?groupId=cdb10c5a-a3b9-4ebd-b21d-c677d4454738&tenantId=73689ee1-b42f-4e25-a5f6-66d1f29bc092)
+  * **see Microsoft Teams** section in [https://oceta-2027-org.github.io/www/OCETA-CURRENT-LIVE-LINKS.html](https://oceta-2027-org.github.io/www/OCETA-CURRENT-LIVE-LINKS.html)
 * **Within the MS Team, you'll find dedicated channels for:**
-  * for general announcements, event updates, and overall OCETA Connect news.
+
 
 ## Schedule
 
