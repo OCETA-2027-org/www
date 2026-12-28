@@ -1,3 +1,6 @@
+# OCETA Current Live Links (Updated with new versions)
+
+[OCETA Current Live Links](OCETA-CURRENT-LIVE-LINKS.md)
 
 # **About OCETA Ecosystem 2027: The Open Cutting-Edge Technologies Academia**
 
