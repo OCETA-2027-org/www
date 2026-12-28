@@ -2,7 +2,7 @@
 # **About OCETA Ecosystem 2027: The Open Cutting-Edge Technologies Academia**
 
 
-Due to recent Youtube diddificult to preict and agressive blocking of VRChat video players ran on Android Quest or mobile devices it is adviced to base the connection to VRChat through PC Link instead of standalone Quest WiFi or mobile devices in case of OCETA Talk Arena live presentations or watch them via MS Teams or VRChat PC (Non-VR). In case of Poster Sessions in OCETA Poster Hall, posters will be presented in format of still images so they will not impact Quest WiFi performance. If poster presenters will want (in addition to main posters) to use videos, they are adviced to use static videos insterad of YouTube.  
+Due to YouTube's recent difficult-to-predict and aggressive blocking of VRChat video players running on Android Quest or mobile devices, it is advised to connect to VRChat through PC Link instead of standalone Quest Wi-Fi or mobile devices for OCETA Talk Arena live presentations, or to watch them via MS Teams or VRChat PC (Non-VR). For Poster Sessions in OCETA Poster Hall, posters will be presented as still images so they will not impact Quest Wi-Fi performance. If poster presenters want to use videos (in addition to their main posters), they are advised to use static videos instead of YouTube.
 
 ## **1. Our Philosophy and Community**
 
@@ -20,12 +20,12 @@ The OCETA Ecosystem operates on an annual lifecycle across three distinct hybrid
 **Strategic Project Phase [What and Why]:**
 
 * **The Strategic Milestone:** This event serves as a semester-end presentation for winter semester projects or an interim milestone for year-long initiatives.
-* **Encouraged Focus:** Presentations are strongly encouraged (though not strictly mandated) to center on the **Strategic Phase (Research & Planning)**. Recommended topics include project ideation, research methodologies, project grounding and initialization, workspace architecture, and comparative evaluations of AI vs. non-AI toolsets within specific domains. Participants may also present completed or to be completed projects from the prespective of new technologies applications.
+* **Encouraged Focus:** Presentations are strongly encouraged (though not strictly mandated) to center on the **Strategic Phase (Research & Planning)**. Recommended topics include project ideation, research methodologies, project grounding and initialization, workspace architecture, and comparative evaluations of AI vs. non-AI toolsets within specific domains. Participants may also present completed or to-be-completed projects from the perspective of new technology applications.
 * **Faculty & Industry Participation:** Academics and industry partners are actively invited to deliver dedicated talks to share their technical expertise, pedagogical strategies, and research toolsets directly with students.
 * **Broader Guest Audience:** We invite a broader guest audience of OCETA Community student supervisors. Attendance does not require presenting; the OCETA sessions provide cross-disciplinary insights into new technology applications beneficial to all faculty and students.
 * **Format & Duration:** The conference features both live speaker sessions and poster exhibitions. The single day's session should take about 2.5 hours, with VR segments prioritized early due to VR headset battery limitations.
 * **The Qualification Mechanism:** The Winter Lounge serves as the official proving ground where top-tier student projects qualify for nomination to the flagship OCETA Connect conference.
-* **Semester Projects:** If you prefer semester project presentation format for presentation, you can also follow the same format as Spring's Tactical Project Phase (see **B. OCETA Lounge Spring**) 
+* **Semester Projects:** If you prefer a semester project presentation format, you can also follow the same format as Spring's Tactical Project Phase (see **B. OCETA Lounge Spring**).
 
 
 ### **B. OCETA Lounge Spring (Early June 2027)**
@@ -44,8 +44,6 @@ The OCETA Ecosystem operates on an annual lifecycle across three distinct hybrid
 *The premier academic and industry summit.*
 
 * **The Academic Summit:** Dedicated exclusively to advanced academic and enterprise-grade AI, XR, and new media implementations.
-
-
 * **Student Laureates:** High-performing student projects qualified during the Spring Lounge are elevated to present on this global stage alongside established researchers and industry pioneers.
 
 ## **3. Presentation Formats & Hybrid Spaces**
@@ -53,11 +51,9 @@ The OCETA Ecosystem operates on an annual lifecycle across three distinct hybrid
 To support diverse technical requirements, all participants across the OCETA Lounge and OCETA Connect events choose between two presentation tracks:
 
 1. **Standard Speaker Presentation:** A live oral presentation hosted in the **OCETA Arena** (VRChat) with a synchronized 2D broadcast to Microsoft Teams.
-
-
 2. **Interactive Poster Session (OCETA Hall):** An immersive poster exhibition hosted in the custom-built **OCETA Hall** within VRChat.
-* *Accessibility Standard:* A dedicated VR headset is **not required**. Participants can navigate the VRChat environment in standard Desktop Mode on a PC screen, identical to a 3D PC application. Alternatively, participants can choose to join the session in VR Mode (PCVR or standalone Quest) for full immersion.
-* *Technical Constraint:* Posters must be submitted as **static visual slides without animations** until technical optimizations for dynamic in-world media rendering are deployed.
+   * *Accessibility Standard:* A dedicated VR headset is **not required**. Participants can navigate the VRChat environment in standard Desktop Mode on a PC screen, identical to a 3D PC application. Alternatively, participants can choose to join the session in VR Mode (PCVR or standalone Quest) for full immersion.
+   * *Technical Constraint:* Posters must be submitted as **static visual slides without animations** until technical optimizations for dynamic in-world media rendering are deployed.
 
 
 
