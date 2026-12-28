@@ -4,19 +4,13 @@
 
 ## Introductory video guides:
 
-1. [How to Join Microsoft Teams Meeting as Guest (No Account Required 2026)](https://www.youtube.com/watch?v=dWSxSfCZlFQ)<br>
+1. [How to Join Microsoft Teams Meeting as Guest (No Account Required)](https://www.youtube.com/watch?v=dWSxSfCZlFQ)<br>
 2. [Screen Sharing in Teams](https://www.youtube.com/shorts/4DoLIctlh1Q)<br>
 
-### How to connect to the OCETA meeting
+### How to connect to the OCETA MS Teams meeting
 
 _____________________________________________________________
-Microsoft Teams meeting
-Join: https://teams.microsoft.com/meet/341792707477124?p=OCDQtP3hQ4t2ce1IQc
-Meeting ID: 341 792 707 477 124
-Passcode: H5qz74we
-
-
-[Need help?](https://aka.ms/JoinTeamsMeeting?omkt=en-US)  [|](https://teams.microsoft.com/l/meetup-join/19%3anbOz9e0lMqp_xePd1XjyIKPgOVI3vY6SoHIrtNoUoPo1%40thread.tacv2/1782034190121?context=%7b%22Tid%22%3a%2273689ee1-b42f-4e25-a5f6-66d1f29bc092%22%2c%22Oid%22%3a%224eb7e274-21a0-4617-a4f5-dda769353b11%22%7d) [](https://teams.microsoft.com/l/meetup-join/19%3anbOz9e0lMqp_xePd1XjyIKPgOVI3vY6SoHIrtNoUoPo1%40thread.tacv2/1782034190121?context=%7b%22Tid%22%3a%2273689ee1-b42f-4e25-a5f6-66d1f29bc092%22%2c%22Oid%22%3a%224eb7e274-21a0-4617-a4f5-dda769353b11%22%7d) <br>
+See link in the section "Microsoft Teams meeting" in [MS Teams meeting link](../OCETA-CURRENT-LIVE-LINKS.md)" 
 ____________________________________________________________________________
 
 ---
