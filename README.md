@@ -75,6 +75,8 @@ Participation in the presentation tracks is governed by academic supervision:
 - [Announcements](https://oceta-2027-org.github.io/www/docs/announcements.html) — General updates and announcements for the event.
 - [About OCETA Connect 2026](https://oceta-2027-org.github.io/www/docs/OCETA_Connect_2026-About.html) — Overview of the event scope, core philosophy, flexible openness principle, hybrid format, and organizing institutions.
 
+- [Live Links to OCETA worlds' instances' pages and OCETA MS Teams meeting](https://oceta-2027-org.github.io/www/OCETA-CURRENT-LIVE-LINKS.html)
+
 ## Guides
 
 - [Guide 6: VRChat Must Know](https://oceta-2027-org.github.io/www/guides/OCETA-Guide_6-VRC-Must_Know.html) — Quick guide to joining the OCETA Arena world and troubleshooting video stream or audio issues in VRChat.
