@@ -2,8 +2,8 @@
 
 ### Joining the OCETA Arena world
 
-If I am not your frind on VR Chat yet, send me the friend request.
-Search for me (username: **_xCaprainx_**) (red arrow and send me friend request), and if we are already friends, click my icon in the Social menu "All Friends"
+If I am not your friend on VR Chat yet, send me the friend request.
+Search for me (username: **__xCaprainx__**) (red arrow and send me friend request), and if we are already friends, click my icon in the Social menu "All Friends"
 
 ![alt text](OCETA-Guide_6-VRC-Must_Know/VRC-Menu-Friend.png)
 
