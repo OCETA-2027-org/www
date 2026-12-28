@@ -1,4 +1,4 @@
-# Guide 0 - MS Teams Participants
+# Guide 0: MS Teams Participants
 
 [If you have any questions ask:](mailto:czart@amu.edu.pl) [czart@amu.edu.pl](mailto:czart@amu.edu.pl)
 

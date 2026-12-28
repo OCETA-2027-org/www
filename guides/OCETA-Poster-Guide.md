@@ -2,7 +2,7 @@
 
 The minimum you should prepare for the poster session is your poster PDF file. If you would also like to include a companion video, you can host it on YouTube—or better yet, on a static web host (such as GitHub Pages) to avoid YouTube's Wi-Fi streaming blocks on standalone Quest headsets—and submit the direct video URL in the VRChat video player's URL field.
 
-See the video preparation guide: [Static-Video-Guide.md](Static-Video-Guide/Static-Video-Guide.md)
+See the video preparation guide: [Static-Video-Guide.md](OCETA-Static-Video-Guide.md)
 
 ## How to prepare a poster
 
@@ -98,7 +98,7 @@ Quest Wi-Fi users (standalone Quest 2/3 VR) should be aware that YouTube frequen
 
 ### Optional Fix for Quest Standalone: Hosting Static URLs
 
-If you want videos to play reliably on Quest 2 and Quest 3 **without a PC**, bypass YouTube entirely by hosting your own static video files (such as `.mp4` or `.m3u8`) on your own website or cloud storage (for example, GitHub Pages — see [Static-Video-Guide.md](Static-Video-Guide/Static-Video-Guide.md)). To make static URLs work in VRChat, your setup must meet these requirements:
+If you want videos to play reliably on Quest 2 and Quest 3 **without a PC**, bypass YouTube entirely by hosting your own static video files (such as `.mp4` or `.m3u8`) on your own website or cloud storage (for example, GitHub Pages — see [Static-Video-Guide.md](OCETA-Static-Video-Guide.md)). To make static URLs work in VRChat, your setup must meet these requirements:
 
 1. **Direct Link to the Video (`https://`):** The URL must point directly to the raw video file (e.g., `https://yoursite.com/video.mp4`), not an HTML webpage with an embedded player. Quest strictly requires encrypted `https://` links and standard **8-bit H.264 + AAC** encoding.
 2. **Allow Untrusted URLs Enabled:** Because personal websites are not on VRChat's default global allowlist, every user watching the video must turn on **Allow Untrusted URLs** in their VRChat Comfort & Safety settings (see steps below).

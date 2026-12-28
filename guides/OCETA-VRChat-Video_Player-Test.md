@@ -110,7 +110,7 @@ The best option is to use PC or VR over PC (PCVR / PC Link) on Windows for VRCha
 
 If you are using standalone Quest Wi-Fi, you might have problems with YouTube (YT) aggressively blocking suspicious traffic. Talks in the **OCETA Talk Arena** are streamed through YouTube; for **OCETA Poster Hall** sessions, it depends on whether a poster author uses additional video streaming from YouTube instead of static video URLs. You can always connect to OCETA Talks through MS Teams meetings. Alternatively, you can also use MS Teams if a given poster is presented through a dedicated MS Teams meeting instead of VRChat. You can also use the mobile VRChat app to connect to OCETA Talks or Posters, but mobile Android suffers from the same YouTube streaming blocks as Quest Wi-Fi.
 
-To work around Quest Wi-Fi YouTube blocking, either connect to VRChat through **PC Link** or have presenters use a **static video URL** instead of YouTube (note that VRChat users must then enable **Allow Untrusted URLs** — see the video guide: [How to Enable Allow Untrusted URLs](https://www.youtube.com/watch?v=SlkuQIhKxu4)).
+To work around Quest Wi-Fi YouTube blocking, either connect to VRChat through **PC Link** or have presenters use a **static video URL** instead of YouTube (note that VRChat users must then enable **Allow Untrusted URLs** — see [How to Enable Allow Untrusted URLs](https://www.youtube.com/watch?v=SlkuQIhKxu4) and the [OCETA Static Video Guide](OCETA-Static-Video-Guide.md)).
 
 ### There is no native support for VRChat on Mac or Linux
 
@@ -157,3 +157,4 @@ Official guide: [Getting Started with VRChat](https://help.vrchat.com/hc/en-us/a
 
 * [Guide 6: VRChat Must Know](https://oceta-2027-org.github.io/www/guides/OCETA-Guide_6-VRC-Must_Know.html) — Adding `_xCaptainx_` as a friend, joining the world, and audio/stream troubleshooting.
 * [OCETA Poster Hall — Presenter Poster Guide](https://oceta-2027-org.github.io/www/guides/OCETA-Poster-Guide.html) — Poster preparation, Quest Wi-Fi YouTube issues, and static video hosting.
+* [OCETA Static Video Guide](https://oceta-2027-org.github.io/www/guides/OCETA-Static-Video-Guide.html) — Exporting and hosting Quest-optimized MP4 videos on GitHub Pages.

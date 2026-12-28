@@ -11,7 +11,7 @@
 ![Overview map of OCETA Talk Arena with numbered areas](OCETA_Arena-Map/page1_img1.png)
 
 
-# After you join VRChat OCETA Talk Arena
+## After you join VRChat OCETA Talk Arena
 
 1.​ After you join OCETA Talk Arena in VRChat. <br>
 2.​ Continue to activate the Presentation Screen by clicking on the "Join Stream" button so the screen on the front wall will show up. In case of synchronization problems (slides should be visible on the screen but are not) please click the "Resync Stream" button. If this does not help, please try "Rejoin Stream" / "Resync Stream" buttons again or rejoin the VRChat instance. If the problem persists, please join the OCETA MS Teams meeting.

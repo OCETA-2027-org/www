@@ -43,5 +43,5 @@ To help you stay up-to-date, ask questions before/during/after the event, and co
   * Keep a charging cable or external power bank attached during the session. If your device battery drops below critical levels, immediately drop out of VRChat and switch to the backup MS Teams meeting stream to continue watching without interruption.
 * **VR Headset Troubleshooting**  - in a case of critical problems like e.g. low battery, no streaming audio or video please join the OCETA MS Teams meeting.
 
-# OCETA Talk Arena Map
+## OCETA Talk Arena Map
 See: [OCETA Talk Arena Map](https://oceta-2027-org.github.io/www/guides/OCETA_Arena-Map.html)

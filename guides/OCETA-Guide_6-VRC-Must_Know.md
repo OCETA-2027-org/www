@@ -1,4 +1,4 @@
-# Guide 6: VR Chat Must Know
+# Guide 6: VRChat Must Know
 
 ## Add me as a friend
 
