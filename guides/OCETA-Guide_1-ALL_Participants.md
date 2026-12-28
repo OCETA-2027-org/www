@@ -6,8 +6,8 @@
 
 We're thrilled to have you join our OCETA event! To ensure the best possible experience for everyone in our unique hybrid environment, please take a moment to review these important points:
 
-* If you want to see how current version of the OCETA Arena looks like, log into [VRChat.com](http://vrchat.com) 
-and visit [the world’s page:](https://vrch.at/gn38jjmt) [https://vrch.at/gn38jjmt](https://vrch.at/gn38jjmt)   
+* If you want to see how current versions of the OCETA Talk Arena and OCETA Poster Hall looks like, log into [VRChat.com](http://vrchat.com) 
+and visit the worlds' pages see section VRChat Links in [https://oceta-2027-org.github.io/www/OCETA-CURRENT-LIVE-LINKS.html](https://oceta-2027-org.github.io/www/OCETA-CURRENT-LIVE-LINKS.html)   
 * If you would like to join OCETA Arena event in VR Chat please send your VR Chat ID to czart@amu.edu.pl and send a friend request to OCETA Lead VR Chat ID: “\_xCaptainx\_”
 
 ## Stay Connected & Informed with OCETA Connect on MS Teams!
