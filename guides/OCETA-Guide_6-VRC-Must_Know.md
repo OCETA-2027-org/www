@@ -2,8 +2,14 @@
 
 ### Joining the OCETA Arena world
 
-If I am not your friend on VR Chat yet, send me the friend request.
-Search for me (username: **_\_xCaprainx\__**) (red arrow and send me friend request), and if we are already friends, click my icon in the Social menu "All Friends"
+If I am not your friend on VR Chat yet, send me your VRChat ID by email (to czart@amu.edu.pl) and then send me the friend request.
+
+
+Search for me (username: **_\_xCaprainx\__**) (red arrow and send me friend request - click "Add Friend"), 
+
+![alt text](OCETA-Guide_6-VRC-Must_Know/VRC-Menu-Add_Frienf.png)
+
+When I notice your request and accept it (send me your VRChat ID before by email), then and and if we are already friends, click my icon in the Social menu "All Friends"
 
 ![alt text](OCETA-Guide_6-VRC-Must_Know/VRC-Menu-Friend.png)
 
