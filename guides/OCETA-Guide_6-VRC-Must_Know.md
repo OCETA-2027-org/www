@@ -1,17 +1,33 @@
 # Guide 6: VR Chat Must Know
 
-### Joining the OCETA Arena world
+## Add me as a friend
 
 If I am not your friend on VR Chat yet, send me your VRChat ID by email (to czart@amu.edu.pl) and then send me the friend request.
 
-
 Search for me (username: **_\_xCaprainx\__**) (red arrow and send me friend request - click "Add Friend"), 
 
-(To open the VRChat Main Menu click Esc on PC or manu button on VR controller)
+To open the VRChat Main Menu click Esc on PC or manu button on VR controller and go to Social
+
+![alt text](OCETA-Guide_6-VRC-Must_Know/VRC-Menu-Social.png)
+
+Click User Search
+
+![alt text](OCETA-Guide_6-VRC-Must_Know/VRC-Menu-User_Search.png)
+
+Search for me (username: **_\_xCaprainx\__**)
+
+![alt text](OCETA-Guide_6-VRC-Must_Know/VRC-Menu-User_Search_xCaptainx_.png)
+
+Add me as friend
 
 ![alt text](OCETA-Guide_6-VRC-Must_Know/VRC-Menu-Add_Frienf.png)
 
 When I notice your request and accept it (send me your VRChat ID before by email), then and and if we are already friends, click my icon in the Social menu "All Friends"
+
+
+## Join me when I am in the OCETA world. 
+
+Open VRChat Main menu and search for me among your friends.
 
 ![alt text](OCETA-Guide_6-VRC-Must_Know/VRC-Menu-Friend.png)
 
