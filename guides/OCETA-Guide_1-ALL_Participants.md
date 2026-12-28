@@ -15,7 +15,7 @@ and visit the worlds' pages see section VRChat Links in [https://oceta-2027-org.
 To help you stay up-to-date, ask questions before/during/after the event, and connect with the wider OCETA Connect community, we have a dedicated **Microsoft Teams space.**
 
 * **Join the "OCETA Connect Hub" Team on MS Teams:**<br>
-  * **see Microsoft Teams** section in [https://oceta-2027-org.github.io/www/OCETA-CURRENT-LIVE-LINKS.html](https://oceta-2027-org.github.io/www/OCETA-CURRENT-LIVE-LINKS.html)
+  * **see Microsoft Teams meeting** section in [https://oceta-2027-org.github.io/www/OCETA-CURRENT-LIVE-LINKS.html](https://oceta-2027-org.github.io/www/OCETA-CURRENT-LIVE-LINKS.html)
 * **Within the MS Team, you'll find dedicated channels for:**
 
 

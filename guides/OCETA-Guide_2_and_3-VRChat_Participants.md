@@ -1,4 +1,4 @@
-# Guide 2: VRChat Presenters (VRCP)
+# Guide 2: OCETA Talk ArenaPresenters (VRCP)
 
 **Welcome, OCETA Connect VRChat Presenter!**
 
