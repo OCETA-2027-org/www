@@ -1,7 +1,3 @@
-
-
-
-
 # OCETA Poster Hall — Presenter Poster Guide
 
 The minimum you should prepare for the poster session is your poster PDF file. If you would also like to include a companion video, you can host it on YouTube—or better yet, on a static web host (such as GitHub Pages) to avoid YouTube's Wi-Fi streaming blocks on standalone Quest headsets—and submit the direct video URL in the VRChat video player's URL field.
@@ -18,9 +14,9 @@ Examples of posters:
 
 ---
 
-- Please send your poster PDF (or a presentation of up to **9 slides** for us to convert into a poster) to email: [EMAIL_ADDRESS] with email titled: `"OCETA Lounge Winter 2027 - Poster"`.
+- Please send your poster PDF (or a presentation of up to **9 slides** for us to convert into a poster) to email: czart@amu.edu.pl with email titled: `"OCETA Lounge Winter 2027 - Poster"`.
 - You may also include a **YouTube URL or direct static video URL** (e.g., an `.mp4` hosted on GitHub Pages) if you would like a companion video pre-installed in your booth (you will still be able to enter or change a video URL in-world via your booth video player's URL input field).
-- Posters will also be available on MS Teams before the poster sessions for participants to familiarise themselves with the covered topics and prepare for discussions with the authors.
+- Posters will also be available on MS Teams before the poster sessions for participants to familiarize themselves with the covered topics and prepare for discussions with the authors.
 - **How to Join:** Participants can join the **OCETA Poster Hall** in VRChat either with a **VR headset** (Meta Quest 2 or PCVR) or simply using a **computer screen** (PC Desktop mode) as a 3D game-like environment.
 
 ---
@@ -129,6 +125,6 @@ To watch videos hosted on custom websites or personal servers (such as static `.
 ## 5. Submission Checklist
 
 - [ ] **Single-page PDF** (`1` page only) **or up to 9 presentation slides** for us to convert into a poster.
-- [ ] **Poster Title** (displayed on your Booth Teleport door in the Poster Hall VRChat world).
+- [ ] **Poster Title** (displayed on your Booth Teleport door in the **OCETA Poster Hall** VRChat world).
 - [ ] **Orientation** (`Portrait` or `Landscape`).
 - [ ] **Companion Video URL** *(optional)* — a YouTube URL or direct static video URL (e.g., GitHub Pages `.mp4`) for pre-installation in your booth's `16:9` player (you can also enter a video URL in-world using the player's URL input field).

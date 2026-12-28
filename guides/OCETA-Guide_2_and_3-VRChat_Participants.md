@@ -1,17 +1,17 @@
-# Guide 2: OCETA Talk ArenaPresenters (VRCP)
+# Guide 2: OCETA Talk Arena Presenters (VRCP)
 
 **Welcome, OCETA Connect VRChat Presenter!**
 
 We're excited to have you share your insights in our immersive "OCETA Arena." Here’s what you need to know:
 
-* **Read "Guide 1: Instructions for ALL Participants" First!**  (Especially sections on Patience, Streaming Delay, Speak Signals, Backup Plan, Power Management).
+* **Read "[Guide 1: Instructions for ALL Participants](https://oceta-2027-org.github.io/www/guides/OCETA-Guide_1-ALL_Participants.html)" First!**  (Especially sections on Patience, Streaming Delay, Speak Signals, Backup Plan, Power Management).
 
-**IMPORTANT:**  Do not use in presentation anything risky and unlicensed to prevent YouTube stream ban (visuals nor audio).
+**IMPORTANT:**  Do not use in presentation anything risky and unlicensed to prevent YouTube stream ban (neither visuals nor audio).
 
 ## Presentation Modes:
 
 * **Presenting in MS Teams:**<br>
-  * This is regular MS Teams presentation using MS Team Share feature:
+  * This is regular MS Teams presentation using MS Teams Share feature:
 [https://www.youtube.com/watch?v=ou6NCOZkvmY](https://www.youtube.com/watch?v=ou6NCOZkvmY)
 * **Presenting in VRChat:**<br>
   * You will be presenting from within the VRChat "OCETA Arena."
@@ -22,24 +22,23 @@ We're excited to have you share your insights in our immersive "OCETA Arena." He
   * If you will connect to VR Chat on your PC desktop (without VR) you can control your slides through typical PC MS Teams Sharing.
 * **Presentation Submission:**<br>
   * Please send your presentation file (PDF preferred; Google Slides/Docs or MS Word also acceptable) or a link to your online presentation to the OCETA Lead
-(czart@amu.edu.pl) by **at least one day before the event.**  This allows our Slides
-Manager (SM) to prepare for smooth slide advancement during your talk.
+(czart@amu.edu.pl) by **at least one day before the event.**  This allows our Slide
+Operator (SO) to prepare for smooth slide advancement during your talk.
 
-## Presenting in VRChat Arena
+## Presenting in VRChat Talk Arena
 
-* **VRchat Indirect Slide Control Panel:**<br>
+* **VRChat Indirect Slide Control Panel:**<br>
   * Within the presenter area in VRChat, you will see virtual "buttons."
-  * **Use these buttons to signal to the Slides Operator (SO) to manage slides:**
+  * **Use these buttons to signal to the Slide Operator (SO) to manage slides:**
     * Next Slide
     * Previous Slide
-    * Jump +5 Slides
     * Jump +5 Slides
     * Jump -5 Slides
     * First Slide
     * Last Slide
   * When you press a button, it will light up, indicating your request is active.
   * The light will go off once the SO has performed the action, confirming it's done.
-  * Please wait for this confirmation before you will click another slide's control button. Remember that the slide change will appear on the streaming screen with the 10-15 seconds delay.
+  * Please wait for this confirmation before clicking another slide's control button. Remember that the slide change will appear on the streaming screen with the 10-15 seconds delay.
 * **Audio & Speaking:**<br>
   * Ensure your VRChat microphone is working clearly. Test it before the event.
   * Speak clearly and at a moderate pace, mindful of the streaming delay.
@@ -59,7 +58,7 @@ We appreciate your contribution to the OCETA Experience!
 
 **Welcome to the OCETA Arena in VRChat!**
 
-* **Read "Guide 1: Instructions for ALL Participants" First!**  (Especially sections on Patience, Streaming Delay, Speak Signals, Backup Plan, Power Management).
+* **Read "[Guide 1: Instructions for ALL Participants](https://oceta-2027-org.github.io/www/guides/OCETA-Guide_1-ALL_Participants.html)" First!**  (Especially sections on Patience, Streaming Delay, Speak Signals, Backup Plan, Power Management).
 * **Choosing Your Avatar - IMPORTANT for Quest Users:**<br>
   * To ensure good performance for everyone, especially attendees on Meta Quest headsets, please choose a **lightweight, "Good" or "Medium" performance-ranked**
 **avatar.**
