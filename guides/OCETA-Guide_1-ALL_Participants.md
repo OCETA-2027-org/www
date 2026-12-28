@@ -28,7 +28,7 @@ To help you stay up-to-date, ask questions before/during/after the event, and co
   * To manage audio and prevent echoing or participants speaking over each other (especially with the stream delay), our **Communication Manager (CM)**  will display visual "Speak Signals" above the main presentation screen (visible in both VRChat and on the MS Teams stream).
   * **Signals will indicate:**
     * **"VRChat Speak" (on a green background)** :
-      * **VRChat Attendees:**  If you wish to ask a question or make a comment, please move your avatar to approach one of the **red lines** located in front of the seating rows in the "OCETA Connect Arena." This will activate a "loud speaking mode" so your voice can be heard throughout the Arena and on the stream. Please speak clearly, then step away from the white/red lines. (See OCETA Arena Map [OCETA Arena Map](https://oceta-pro.github.io/guides/OCETA_Arena-Map.html))
+      * **VRChat Attendees:**  If you wish to ask a question or make a comment, please move your avatar to approach one of the **red lines** located in front of the seating rows in the "OCETA Connect Arena." This will activate a "loud speaking mode" so your voice can be heard throughout the Arena and on the stream. Please speak clearly, then step away from the white/red lines. (See OCETA Arena Map [OCETA Arena Map](https://oceta-2027-org.github.io/www/guides/OCETA_Arena-Map.html))
     * **"MS Teams Speak" (on a green background)** :
       * Attendees in MS Teams may unmute microphones. **Please pay close attention to these signals and** **mute your microphone when not indicated to speak.**  This is crucial for a smooth audio experience for everyone.
 
@@ -49,4 +49,4 @@ To help you stay up-to-date, ask questions before/during/after the event, and co
 Thank you for being part of the OCETA Experience! Your participation and understanding help us shape the future of OCETA Connect.
 
 # OCETA Arena Map
- a. See: [OCETA Arena Map](https://oceta-pro.github.io/guides/OCETA_Arena-Map.html)
+ a. See: [OCETA Arena Map](https://oceta-2027-org.github.io/www/guides/OCETA_Arena-Map.html)
