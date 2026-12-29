@@ -181,9 +181,9 @@ All four checks must pass:
 
 ## Step 6: Host & Stream in VRChat (AVPro)
 
-1. Push `final_blurred_q2.mp4` to a public GitHub repository **without Git LFS** (LFS serves a ~130-byte pointer text file, which breaks streaming).
-2. Enable **Settings → Pages → Deploy from a branch** (`main`, `/ (root)`).
-3. Paste the direct Pages URL (`https://<username>.github.io/<repo-name>/final_blurred_q2.mp4` — supports HTTP `Range` / `206 Partial Content`) into the VRChat world player set to **AVPro** mode (not Unity Video). Enable **Allow Untrusted URLs** if prompted (see [OCETA Static Video Guide](OCETA-Static-Video-Guide.md#step-3-publish-to-github-pages-without-git-lfs)).
+1. Host `final_blurred_q2.mp4` on GitHub Pages (**without Git LFS**) following the draft walkthrough: [OCETA GitHub Pages Video Hosting Guide (Draft)](OCETA-GitHub-Pages-Video-Hosting-Guide.md).
+2. Paste the direct Pages URL (`https://<username>.github.io/<repo-name>/final_blurred_q2.mp4` — supports HTTP `Range` / `206 Partial Content`) into the VRChat world player set to **AVPro** mode (not Unity Video).
+3. **Required VRChat setting:** Every viewer **must turn ON `Allow Untrusted URLs`** in **VRChat Settings → Comfort & Safety** to load external `github.io` video URLs. *(In Public/Group Public instances, the world creator must also whitelist `github.io` on VRChat.com.)*
 
 ---
 
